@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tohid Tamboli — Senior Site Reliability Engineer &amp; Automation Architect</title>
+  <meta
+    name="description"
+    content="Portfolio and interactive resume of Tohid Tamboli — Senior Site Reliability Engineer specializing in Cloud, Distributed Systems, Python, Ansible, OpenShift, and AIOps."
+  />
+
+  <!-- Google Fonts: Fraunces (warm expressive serif) + DM Sans (clean legible sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient sunlit studio glow (decorative, hidden in print) -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Tohid Tamboli Home">
+        <span class="brand-monogram" aria-hidden="true">TT</span>
+        <span class="brand-name">Tohid Tamboli</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Switch to dark mode"
+            title="Toggle light/dark mode"
+          >
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Print-only formal resume header -->
+    <section class="print-header" aria-hidden="true">
+      <h1>Tohid Tamboli</h1>
+      <p class="print-role">Senior Site Reliability Engineer | Cloud, Distributed Systems, Python &amp; Automation Engineering</p>
+      <p class="print-contact">
+        Pune, India 411026 &nbsp;|&nbsp; https://www.linkedin.com/in/tohid-tamboli-128636a1/ &nbsp;|&nbsp; https://github.com/cupofcaffeine
+      </p>
+    </section>
+
+    <!-- 1. Hero Section -->
+    <section id="about" class="hero section">
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to exciting opportunities &middot; Pune, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hey there, I'm Tohid <span class="wave-emoji" aria-hidden="true">👋</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Senior Site Reliability Engineer &middot; Cloud, Distributed Systems &amp; Automation
+          </p>
+
+          <p class="hero-lead">
+            I design and automate resilient cloud-native platforms, self-healing AIOps pipelines, and
+            Python-driven tooling that turn operational complexity into calm, predictable reliability.
+            With 12+ years of progressive experience and an M.Sc. in Computer Science, I love building
+            large-scale infrastructure and local LLM workflows that help global engineering teams ship with confidence.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <span>Get in Touch</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <span>See My Work</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Warm Studio Impact Highlights -->
+        <div class="impact-strip reveal" aria-label="Career Highlights">
+          <div class="impact-card">
+            <span class="impact-value">12+ yrs</span>
+            <span class="impact-label">SRE, Cloud &amp; Platform Engineering</span>
+          </div>
+          <div class="impact-card">
+            <span class="impact-value">#1 Winner</span>
+            <span class="impact-label">IBM Automation Hackathon (2020)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Experience Timeline -->
+    <section id="experience" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Career Journey</span>
+            <h2 class="section-title">Experience Timeline</h2>
+            <p class="section-desc">
+              Over a decade of scaling enterprise automation platforms, shipping reliable cloud architectures, and solving tough infrastructure puzzles.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn btn-sm btn-outline expand-all-btn"
+            id="toggleAllExperience"
+            aria-pressed="false"
+          >
+            Expand All Details
+          </button>
+        </div>
+
+        <ol class="timeline">
+          <!-- Role 1: IBM -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card is-expanded">
+              <header class="timeline-header">
+                <div class="timeline-meta">
+                  <span class="timeline-date">01/2020 &ndash; Present</span>
+                  <span class="timeline-location">Pune, India</span>
+                </div>
+                <h3 class="timeline-role">
+                  Senior Software &amp; Site Reliability Engineer
+                  <span class="timeline-role-note">(Enterprise Automation Platform Owner)</span>
+                </h3>
+                <p class="timeline-company">IBM India Pvt. Ltd.</p>
+              </header>
+
+              <p class="timeline-summary">
+                Own and scale IBM's enterprise Ansible Automation Platform serving 103+ engineering users, 11,881+ managed hosts, and ~800 automated workflows/month under strict SLO/SLA commitments.
+              </p>
+
+              <button
+                type="button"
+                class="timeline-toggle"
+                aria-expanded="true"
+                aria-controls="exp-ibm"
+              >
+                <span class="toggle-text">Hide details</span>
+                <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+
+              <div class="timeline-details" id="exp-ibm">
+                <ul class="timeline-bullets">
+                  <li>
+                    Architected and scaled enterprise software automation, GitOps workflows, and Infrastructure-as-Code solutions using Python, Ansible, Terraform, SQL, and Shell with full HA/DR readiness.
+                  </li>
+                  <li>
+                    Engineered automated deployment, upgrade, and migration pipelines for IBM ELM, DB2 (migrations, upgrades, FixPacks), and standardized RPM software packaging while optimizing AWS, OpenShift, and Kubernetes workloads.
+                  </li>
+                  <li>
+                    Developed AIOps self-healing triggers, Splunk/Instana observability integrations, log-classification/event-correlation engines, and Ollama LLM-backed internal assistants, leading cross-functional production releases and deep-dive RCA.
+                  </li>
+                </ul>
+                <div class="timeline-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">Ansible AAP</span>
+                  <span class="tag">OpenShift &amp; K8s</span>
+                  <span class="tag">Terraform</span>
+                  <span class="tag">Ollama &amp; AIOps</span>
+                  <span class="tag">IBM DB2</span>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <!-- Role 2: Datamatics -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <header class="timeline-header">
+                <div class="timeline-meta">
+                  <span class="timeline-date">04/2018 &ndash; 12/2019</span>
+                  <span class="timeline-location">IBM ISDL BCO Team</span>
+                </div>
+                <h3 class="timeline-role">Software &amp; Automation Consultant</h3>
+                <p class="timeline-company">Datamatics Global Services Limited</p>
+              </header>
+
+              <p class="timeline-summary">
+                Streamlined continuous delivery and production patch rollouts for Engineering Lifecycle Management (ELM) applications across global teams.
+              </p>
+
+              <button
+                type="button"
+                class="timeline-toggle"
+                aria-expanded="false"
+                aria-controls="exp-datamatics"
+              >
+                <span class="toggle-text">View details</span>
+                <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+
+              <div class="timeline-details" id="exp-datamatics" hidden>
+                <ul class="timeline-bullets">
+                  <li>
+                    Engineered automated deployment and continuous delivery pipelines for Engineering Lifecycle Management (ELM) applications and production patch rollouts using Ansible and Git.
+                  </li>
+                  <li>
+                    Developed production Shell automation scripts and scheduled jobs while collaborating closely with software development and site engineering teams to ship production releases and resolve software defects.
+                  </li>
+                </ul>
+                <div class="timeline-tags">
+                  <span class="tag">Ansible</span>
+                  <span class="tag">Git</span>
+                  <span class="tag">Shell Scripting</span>
+                  <span class="tag">IBM ELM</span>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <!-- Role 3: AlgoAnalytics -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <header class="timeline-header">
+                <div class="timeline-meta">
+                  <span class="timeline-date">12/2016 &ndash; 04/2018</span>
+                  <span class="timeline-location">Cloud &amp; APIs</span>
+                </div>
+                <h3 class="timeline-role">DevOps &amp; Platform Software Engineer</h3>
+                <p class="timeline-company">AlgoAnalytics</p>
+              </header>
+
+              <p class="timeline-summary">
+                Built enterprise WSO2 API gateways and ISO 27001-compliant AWS cloud infrastructure delivering 99.99% availability.
+              </p>
+
+              <button
+                type="button"
+                class="timeline-toggle"
+                aria-expanded="false"
+                aria-controls="exp-algo"
+              >
+                <span class="toggle-text">View details</span>
+                <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+
+              <div class="timeline-details" id="exp-algo" hidden>
+                <ul class="timeline-bullets">
+                  <li>
+                    Built and managed enterprise API gateways, monetization workflows, and integrations using WSO2 alongside Python/Shell automation, GitLab/Jenkins CI/CD pipelines, Ansible, and AWS cloud infrastructure.
+                  </li>
+                  <li>
+                    Engineered 99.99% availability across centralized authentication, firewall, backup, and IPSec/VPN infrastructure while enforcing ISO 27001 security compliance and accelerating production application deployments.
+                  </li>
+                </ul>
+                <div class="timeline-tags">
+                  <span class="tag">WSO2 API Manager</span>
+                  <span class="tag">AWS</span>
+                  <span class="tag">GitLab &amp; Jenkins</span>
+                  <span class="tag">ISO 27001</span>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <!-- Role 4: Linuxlab -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <header class="timeline-header">
+                <div class="timeline-meta">
+                  <span class="timeline-date">11/2014 &ndash; 11/2015</span>
+                  <span class="timeline-location">Open-Source Systems</span>
+                </div>
+                <h3 class="timeline-role">Linux Admin &amp; Open-Source Engineer</h3>
+                <p class="timeline-company">Linuxlab Technologies</p>
+              </header>
+
+              <p class="timeline-summary">
+                Deployed tailored open-source server stacks, firewalls, and automated maintenance workflows for enterprise client architectures.
+              </p>
+
+              <button
+                type="button"
+                class="timeline-toggle"
+                aria-expanded="false"
+                aria-controls="exp-linuxlab"
+              >
+                <span class="toggle-text">View details</span>
+                <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+
+              <div class="timeline-details" id="exp-linuxlab" hidden>
+                <ul class="timeline-bullets">
+                  <li>
+                    Customized, deployed, and integrated open-source server software&mdash;including Apache/Nginx, Squid, Samba, DHCP, SSH, and pfSense firewalls&mdash;tailored to enterprise client architectures.
+                  </li>
+                  <li>
+                    Automated routine system operations with Shell scripts and cron jobs while ensuring open-source license compliance and high-availability onsite troubleshooting.
+                  </li>
+                </ul>
+                <div class="timeline-tags">
+                  <span class="tag">Linux</span>
+                  <span class="tag">Nginx / Apache</span>
+                  <span class="tag">pfSense</span>
+                  <span class="tag">Shell &amp; Cron</span>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3. Featured Projects Bento Grid -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Selected Work</span>
+            <h2 class="section-title">Featured Systems &amp; Projects</h2>
+            <p class="section-desc">
+              Real-world platforms and automation engines designed to eliminate toil, accelerate delivery, and keep critical workloads humming.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Project 1: Wide Featured Card -->
+          <article class="bento-card bento-wide bento-coral reveal">
+            <div class="bento-top">
+              <span class="bento-badge">Flagship Platform</span>
+              <div class="bento-links">
+                <!-- Replace # with your GitHub repo or architecture writeup URL -->
+                <a href="https://github.com/cupofcaffeine" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View GitHub profile for Enterprise Ansible Platform">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+            <h3 class="bento-title">Enterprise Ansible Automation Platform</h3>
+            <p class="bento-problem">
+              <strong>Problem:</strong> Global engineering teams needed a unified, auditable way to orchestrate infrastructure changes across thousands of heterogeneous hosts without configuration drift.
+            </p>
+            <p class="bento-solution">
+              <strong>Solution:</strong> Architected and governed an HA/DR-ready Ansible Automation Platform (AAP / AWX) with GitOps workflows, powering 103+ engineers, 11,881+ managed hosts, and ~800 automated jobs/month.
+            </p>
+            <div class="bento-tags">
+              <span class="tag">Ansible AAP / AWX</span>
+              <span class="tag">Python</span>
+              <span class="tag">Terraform</span>
+              <span class="tag">GitOps</span>
+              <span class="tag">HA / DR</span>
+            </div>
+          </article>
+
+          <!-- Project 2: AIOps & Ollama -->
+          <article class="bento-card bento-sage reveal">
+            <div class="bento-top">
+              <span class="bento-badge">AI + Reliability</span>
+              <div class="bento-links">
+                <a href="https://github.com/cupofcaffeine" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View Ollama AIOps Assistant on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span>Details</span>
+                </a>
+              </div>
+            </div>
+            <h3 class="bento-title">AIOps Self-Healing &amp; Ollama Ops Assistant</h3>
+            <p class="bento-problem">
+              <strong>Problem:</strong> Incident responders spent valuable time correlating noisy Splunk/Instana alerts and triaging repetitive production logs.
+            </p>
+            <p class="bento-solution">
+              <strong>Solution:</strong> Built private Ollama LLM prompt pipelines, automated log-classification/event-correlation engines, and self-healing triggers to accelerate root cause analysis.
+            </p>
+            <div class="bento-tags">
+              <span class="tag">Ollama LLM</span>
+              <span class="tag">AIOps</span>
+              <span class="tag">Splunk &amp; Instana</span>
+              <span class="tag">Python</span>
+            </div>
+          </article>
+
+          <!-- Project 3: ELM & DB2 -->
+          <article class="bento-card bento-amber reveal">
+            <div class="bento-top">
+              <span class="bento-badge">Release Engineering</span>
+              <div class="bento-links">
+                <a href="https://github.com/cupofcaffeine" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View ELM & DB2 Pipeline details">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span>Details</span>
+                </a>
+              </div>
+            </div>
+            <h3 class="bento-title">Zero-Touch ELM, DB2 &amp; RPM Pipelines</h3>
+            <p class="bento-problem">
+              <strong>Problem:</strong> Multi-step DB2 upgrades, FixPacks, and enterprise ELM patching carried high manual risk across global clusters.
+            </p>
+            <p class="bento-solution">
+              <strong>Solution:</strong> Engineered end-to-end automated migration, patching, and standardized RPM packaging pipelines across OpenShift, Kubernetes, and AWS.
+            </p>
+            <div class="bento-tags">
+              <span class="tag">OpenShift</span>
+              <span class="tag">IBM DB2</span>
+              <span class="tag">RPM Packaging</span>
+              <span class="tag">CI/CD</span>
+            </div>
+          </article>
+
+          <!-- Project 4: Wide Card - API Gateway & ISO 27001 -->
+          <article class="bento-card bento-wide bento-neutral reveal">
+            <div class="bento-top">
+              <span class="bento-badge">Security &amp; APIs</span>
+              <div class="bento-links">
+                <a href="https://github.com/cupofcaffeine" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View WSO2 API Gateway & ISO 27001 platform">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+            <h3 class="bento-title">WSO2 API Gateway &amp; ISO 27001 Cloud Foundation</h3>
+            <p class="bento-problem">
+              <strong>Problem:</strong> Needed scalable API monetization and fast CI/CD releases without compromising strict enterprise security and compliance posture.
+            </p>
+            <p class="bento-solution">
+              <strong>Solution:</strong> Built WSO2 API gateways integrated with GitLab/Jenkins CI/CD, centralized authentication, automated backups, and IPSec/VPN infrastructure&mdash;delivering 99.99% availability under ISO 27001 standards.
+            </p>
+            <div class="bento-tags">
+              <span class="tag">WSO2 API Manager</span>
+              <span class="tag">AWS</span>
+              <span class="tag">GitLab &amp; Jenkins</span>
+              <span class="tag">ISO 27001</span>
+              <span class="tag">IPSec / VPN</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Skills & Toolbox -->
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Toolbox</span>
+            <h2 class="section-title">Skills, Platforms &amp; Credentials</h2>
+            <p class="section-desc">
+              A practical stack forged in production&mdash;from bare-metal Linux and SQL databases to container orchestration and local AI pipelines.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-dot dot-coral" aria-hidden="true"></span>
+              Programming &amp; APIs
+            </h3>
+            <div class="pill-list">
+              <span class="pill">Python</span>
+              <span class="pill">SQL</span>
+              <span class="pill">Shell Scripting (Bash)</span>
+              <span class="pill">PowerShell</span>
+              <span class="pill">YAML</span>
+              <span class="pill">R</span>
+              <span class="pill">RESTful APIs</span>
+              <span class="pill">WSO2 API Management</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-dot dot-sage" aria-hidden="true"></span>
+              Cloud, Containers &amp; IaC
+            </h3>
+            <div class="pill-list">
+              <span class="pill">AWS Architecture</span>
+              <span class="pill">Red Hat OpenShift</span>
+              <span class="pill">Kubernetes</span>
+              <span class="pill">Terraform</span>
+              <span class="pill">Ansible / AAP / AWX</span>
+              <span class="pill">GitOps</span>
+              <span class="pill">RPM Packaging</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-dot dot-amber" aria-hidden="true"></span>
+              AI, Observability &amp; CI/CD
+            </h3>
+            <div class="pill-list">
+              <span class="pill">Ollama LLM Serving</span>
+              <span class="pill">Prompt Pipelines</span>
+              <span class="pill">AIOps &amp; Event Correlation</span>
+              <span class="pill">Splunk</span>
+              <span class="pill">Instana</span>
+              <span class="pill">Nagios</span>
+              <span class="pill">GitHub &amp; GitLab CI</span>
+              <span class="pill">Jenkins</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-dot dot-charcoal" aria-hidden="true"></span>
+              Databases, Security &amp; Superpowers
+            </h3>
+            <div class="pill-list">
+              <span class="pill">IBM DB2</span>
+              <span class="pill">MySQL / MariaDB</span>
+              <span class="pill">SQLite</span>
+              <span class="pill">ISO 27001 Compliance</span>
+              <span class="pill">Linux Systems Engineering</span>
+              <span class="pill">SLO/SLA &amp; HA/DR</span>
+              <span class="pill">Deep-Dive RCA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education, Certifications & Awards -->
+        <div class="credentials-grid reveal">
+          <div class="credential-card">
+            <span class="credential-label">Education</span>
+            <h3 class="credential-title">M.Sc. &amp; B.Sc. in Computer Science</h3>
+            <p class="credential-sub">Fergusson College, Pune</p>
+            <p class="credential-meta">HSC &mdash; S.S. Ajmera Jr. College &middot; SSC &mdash; Priyadarshani School</p>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-label">Certifications</span>
+            <ul class="credential-list">
+              <li><strong>RHCSA</strong> &mdash; Red Hat Enterprise Linux 8</li>
+              <li><strong>Red Hat Specialist in OpenShift (v4.6)</strong> &mdash; ID: 220-053-441</li>
+            </ul>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-label">Awards &amp; Recognition</span>
+            <h3 class="credential-title">#1 Hackathon Winner (2020) &mdash; IBM</h3>
+            <p class="credential-sub">
+              Awarded first place for designing high-impact enterprise automation software that measurably reduced operational toil.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Human Touch / "Beyond Work" Section -->
+    <section id="beyond" class="section beyond-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Human Touch</span>
+            <h2 class="section-title">Beyond the Terminal</h2>
+            <p class="section-desc">
+              Great reliability engineering is about people first. Here are a few things that keep my curiosity humming outside of SLO dashboards.
+            </p>
+          </div>
+        </div>
+
+        <div class="beyond-grid">
+          <article class="beyond-card reveal">
+            <span class="beyond-emoji" aria-hidden="true">🤖</span>
+            <h3 class="beyond-title">Local AI &amp; Open-Source Tinkering</h3>
+            <p class="beyond-text">
+              Started out customizing open-source Linux servers and never lost the itch&mdash;nowadays I love experimenting with local LLMs via Ollama and building small Python utilities that simplify everyday workflows.
+            </p>
+          </article>
+
+          <article class="beyond-card reveal">
+            <span class="beyond-emoji" aria-hidden="true">⚡</span>
+            <h3 class="beyond-title">Hackathon Energy &amp; Rapid Prototyping</h3>
+            <p class="beyond-text">
+              Nothing beats a weekend whiteboard session turning a messy pain point into a working prototype&mdash;the same creative energy that led to winning #1 at IBM's 2020 Hackathon.
+            </p>
+          </article>
+
+          <article class="beyond-card reveal">
+            <span class="beyond-emoji" aria-hidden="true">☕</span>
+            <h3 class="beyond-title">Calm Systems &amp; Blameless Culture</h3>
+            <p class="beyond-text">
+              I'm a big believer in psychological safety, thoughtful documentation, and mentoring teammates so on-call feels calm, collaborative, and human.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Warm Footer & Contact -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-container reveal">
+      <div class="footer-card">
+        <span class="section-eyebrow">Say Hello</span>
+        <h2 class="footer-title">Let's build something reliable (and joyful) together.</h2>
+        <p class="footer-desc">
+          Whether you're scaling cloud-native infrastructure, exploring AIOps and local LLM workflows, or just want to swap notes on Python and SRE craft&mdash;feel free to connect on LinkedIn or explore my work on GitHub.
+        </p>
+
+        <div class="contact-actions">
+          <a
+            href="https://www.linkedin.com/in/tohid-tamboli-128636a1/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            <span>Connect on LinkedIn</span>
+          </a>
+
+          <a
+            href="https://github.com/cupofcaffeine"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+            <span>GitHub Profile</span>
+          </a>
+        </div>
+
+        <div class="social-row">
+          <span class="social-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Pune, India</span>
+          </span>
+
+          <a href="https://github.com/cupofcaffeine" target="_blank" rel="noopener noreferrer" class="social-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+            <span>GitHub</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/tohid-tamboli-128636a1/" target="_blank" rel="noopener noreferrer" class="social-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Crafted with warm studio vibes &amp; zero build steps &middot; &copy; <span id="currentYear">2026</span> Tohid Tamboli</p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
