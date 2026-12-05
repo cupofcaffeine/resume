@@ -12,6 +12,7 @@
   const navMenu = document.getElementById("navMenu");
   const toggleAllExperienceBtn = document.getElementById("toggleAllExperience");
   const currentYearEl = document.getElementById("currentYear");
+  const askUbuntuFlair = document.getElementById("askUbuntuFlair");
 
   /* ========================================================================
      1. Footer Year
@@ -32,6 +33,20 @@
       themeToggle.setAttribute("aria-label", nextLabel);
       themeToggle.setAttribute("title", nextLabel);
     }
+    if (askUbuntuFlair && !askUbuntuFlair.hidden) {
+      const flairTheme = theme === "dark" ? "dark" : "clean";
+      askUbuntuFlair.src = `https://askubuntu.com/users/flair/207187.png?theme=${flairTheme}`;
+    }
+  }
+
+  if (askUbuntuFlair) {
+    askUbuntuFlair.addEventListener("error", () => {
+      askUbuntuFlair.hidden = true;
+      const fallback = askUbuntuFlair.nextElementSibling;
+      if (fallback) {
+        fallback.hidden = false;
+      }
+    });
   }
 
   function initTheme() {

@@ -1061,6 +1061,69 @@ button {
   line-height: 1.62;
 }
 
+.community-badge-card {
+  margin-top: 1.5rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.75rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med);
+}
+
+.community-badge-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent-coral);
+}
+
+.community-badge-copy {
+  max-width: 58ch;
+}
+
+.community-badge-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.community-badge-desc {
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+}
+
+.askubuntu-flair-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-soft);
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.askubuntu-flair-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-coral);
+}
+
+.askubuntu-flair-link img {
+  display: block;
+  border-radius: 6px;
+}
+
+.askubuntu-fallback {
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  color: var(--text-primary);
+}
+
 /* ==========================================================================
    Warm Footer & Contact
    ========================================================================== */
